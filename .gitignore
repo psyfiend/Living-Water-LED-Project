@@ -1,0 +1,9 @@
+.pio
+.vscode
+/firmware/LivingWater-WLED/wled00/wled_eeprom.json
+/firmware/LivingWater-WLED/data/wled_presets.json
+/firmware/LivingWater-WLED/data/wled_config.json
+.DS_Store
+*.bin
+*.elf
+*.bak
