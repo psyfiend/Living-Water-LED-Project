@@ -7,3 +7,4 @@
 *.bin
 *.elf
 *.bak
+*.code-workspace
